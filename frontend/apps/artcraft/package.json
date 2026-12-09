@@ -47,7 +47,7 @@
     "react-router-dom": "^6.26.1",
     "tailwind-merge": "^2.2.2",
     "terser": "^5.51.4",
-    "uuid": "^9.0.1"
+    "uuid": "^14.0.0"
   },
   "devDependencies": {
     "@remix-run/dev": "^2.8.1",
